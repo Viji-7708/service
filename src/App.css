@@ -1,0 +1,61 @@
+/* 
+
+.testimonialCard {
+      width: 100%;
+    overflow: hidden;
+    max-width: 625px;
+    padding: 45px 40px;
+    border-radius: 10px;
+    background-color: #111318;
+    position: relative;
+}
+
+
+.quoteText {
+   color: #fff;
+    font-size: 24px;
+    font-weight: 600;
+    max-width: 415px;
+    line-height: 35px;
+    padding-bottom: 40px;
+   
+  font-family: 'Georgia', serif;
+  
+}
+
+.quoteIcon {
+  position: absolute;
+     top: 35px;
+    right: 35px;
+}
+
+.name{
+ text-transform: uppercase !important;
+ font-size: 20px;
+    font-weight: 600;
+    padding-bottom: 5px;
+    color: #ff3838;
+}
+
+.title{
+font-weight: 600;
+
+  color: #a9a9a9;
+  text-transform: uppercase;
+}
+
+.testimonialImage {
+    position: absolute;
+    bottom: -65px;
+    right: -45px;
+    width: 250px;
+    height: 250px;
+    overflow: hidden;
+    border-radius: 100%;
+    border: 2px solid #ff3838;
+ 
+}
+
+.testimonialImage img {
+  width: 100%;
+} */
