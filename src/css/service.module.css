@@ -62,7 +62,7 @@
 
 .imageleftarrow1 {
   position: absolute;
-  top: 80%;
+  bottom: 50%;
   left: 0;
   bottom: -100px;
   animation: moveLeft1 4s linear infinite alternate;
@@ -88,14 +88,10 @@
   position: absolute;
   top: 150px;
   left: -50px;
-
   animation: moveLeftyellow 4s linear infinite alternate;
   max-width: 50%;
   height: auto;
 }
-
-
-
 
 .servicebusiness {
 
@@ -113,6 +109,8 @@
   border-radius: 5px;
   border: 1px solid #ff3838;
   background-color: #0e0e0e;
+  text-transform: capitalize;
+
 }
 
 .readmore:hover {
@@ -144,24 +142,41 @@
     background-color: #e63333;
     border: 10px solid #ff3838;
   }
-  .circleborder {
-  position: absolute;
-  top: -40px !important;
-  right: -22px;
-  width: 665px;
-  height: 665px;
-  border-radius: 100%;
-  border: 65px solid #ff3838;
 
-}
+  .personimg {
+    width: 243px !important;
+    height: 253px !important;
+    overflow: hidden;
+    border-radius: 100%;
+    object-fit: cover;
+    filter: grayscale(100%);
+    transition: filter 0.4s ease;
+    border: 1px solid transparent;
+  }
+
+  .circleborder {
+    position: absolute;
+    top: -40px !important;
+    right: -22px;
+    width: 665px;
+    height: 665px;
+    border-radius: 100%;
+    border: 65px solid #ff3838;
+
+  }
+
+  .rowscard {
+    display: flex;
+    flex-direction: column !important;
+  }
 
   .cardContainer {
     background-color: #1d1c1c !important;
     background-image: none !important;
     position: relative;
     margin: 0 auto !important;
-    max-width: 388px !important;
-    padding: 20px 30px !important;
+    /* max-width: 388px !important;
+    padding: 20px 30px !important; */
     border-bottom-left-radius: 10px !important;
     border-bottom-right-radius: 10px !important;
   }
@@ -242,8 +257,9 @@
   right: -50px;
 }
 
-.teamember {
-
+.members{
+  text-align: center;
+  text-transform:uppercase;
   font-size: 14px;
   font-weight: 700;
   padding: 8px 15px;
@@ -252,7 +268,6 @@
   display: inline-block;
   color: #ff3838;
   background-color: #0e0e0e;
-  /* font-family: var; */
   border: 1px solid #ff3838;
 
 }
@@ -323,7 +338,7 @@
 
   font-weight: 500;
   color: #ff3838;
-  font-family: var(--heading);
+   font-family: 'Fugaz One', cursive;
 }
 
 .teamicon {
@@ -406,6 +421,15 @@
   /* padding:  120px 0 90px; */
 }
 
+.titlehead {
+  text-align: center;
+  font-family: 'Georgia', serif;
+  color: #fff;
+  font-size: 50px;
+  line-height: 80px;
+  font-weight: 700;
+}
+
 .cardredcontainer::before {
   max-width: 388px;
   bottom: 0;
@@ -456,7 +480,7 @@
   color: #fff;
   font-size: 24px;
   font-weight: 700;
-  font-family: var(--heading);
+  font-family: 'Georgia', serif;
   margin-bottom: 30px;
 }
 
@@ -517,7 +541,7 @@
   padding: 14px 40px;
   font-weight: 600;
   display: inline-block;
-  font-family: var(--heading);
+  font-family: 'Georgia', serif;
   border: 1px solid #ff3838;
 
 }
@@ -553,7 +577,7 @@ a {
 
 
 .teamcard {
-
+text-align: center;
   margin: auto;
   width: 100%;
   overflow: hidden;
@@ -658,4 +682,93 @@ a {
   75% {
     transform: translatey(40px);
   }
+}
+
+.iborderdivbottom {
+  margin-top: 8%;
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.leftborder {
+  width: 80%;
+  display: flex;
+  border-top: 1px solid #1d1c1c;
+  flex-grow: 1;
+  height: 2px;
+  position: relative;
+}
+
+.redline {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 20%;
+  height: 4px;
+  background-color: #ff3b3b;
+}
+
+.arrow {
+  display: flex;
+  gap: 10px;
+}
+
+.arrowbutton {
+  width: 52px;
+  height: 52px;
+  font-size: 25px;
+  margin-left: 15px;
+  border-radius: 100%;
+  border: 2px solid #ff3b3b;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ff3b3b;
+  /* cursor: pointer; */
+  transition: background-color 0.3s ease;
+}
+
+.arrowbutton:hover {
+  background-color: rgba(235, 36, 36, 0.15);
+}
+
+.dynamic {
+  top: 30%;
+  right: 100px;
+  position: absolute;
+  animation: dynamicimgrotation 6s ease-in-out infinite alternate;
+}
+
+@keyframes dynamicimgrotation {
+  0% {
+    transform: translate3d(0px, 47.155px, 0px) rotateX(0deg) rotateY(628.722deg) rotateZ(0deg) scaleX(1) scaleY(1) scaleZ(1);
+  }
+
+}
+
+.slidecircleleft {
+     left: -100px;
+    bottom: 100px;
+  position: absolute;
+  transform: translate3d(0px, 60px, 0px);
+   animation: slideimg  6s ease-in-out infinite;
+}
+
+@keyframes slideimg {
+
+    0% {
+      transform: translateY(60px);
+    }
+
+    50% {
+      transform: translateY(40px);
+    }
+
+    100% {
+      transform: translateY(60px);
+    }
+  
+
 }
